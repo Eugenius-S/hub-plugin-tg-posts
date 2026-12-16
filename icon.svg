@@ -1,7 +1,7 @@
 <svg data-icon-source="icons8:forma-regular-filled/7zrQuOFD9ARc" width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <g id="app-icon">
 <g id="BG">
-<use xlink:href="#stroke0_530_10993" fill="#0097bf" />
+<use xlink:href="#stroke0_530_10993" fill="#189eff" />
 <use xlink:href="#stroke0_530_10993" fill="url(#paint0_radial_530_10993)" fill-opacity="0.8"/>
 <use xlink:href="#stroke0_530_10993" fill="url(#paint1_radial_530_10993)" fill-opacity="0.7"/>
 </g>
@@ -85,12 +85,12 @@
 <feBlend mode="normal" in2="effect5_innerShadow_530_10993" result="effect6_innerShadow_530_10993"/>
 </filter>
 <radialGradient id="paint0_radial_530_10993" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(128 194.875) rotate(-90) scale(194.875 272.855)">
-<stop offset="0.394179" stop-color="#bcf8fb" stop-opacity="0" />
-<stop offset="1" stop-color="#bcf8fb" />
+<stop offset="0.394179" stop-color="#dff7fe" stop-opacity="0" />
+<stop offset="1" stop-color="#dff7fe" />
 </radialGradient>
 <radialGradient id="paint1_radial_530_10993" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(128 256) rotate(-90) scale(159 302.327)">
-<stop offset="0.1" stop-color="#b8d7ff" />
-<stop offset="1" stop-color="#b8d7ff" stop-opacity="0" />
+<stop offset="0.1" stop-color="#81eeb4" />
+<stop offset="1" stop-color="#81eeb4" stop-opacity="0" />
 </radialGradient>
 <linearGradient id="paint2_linear_530_10993" x1="0.000976563" y1="256" x2="256.001" y2="0" gradientUnits="userSpaceOnUse">
 <stop offset="0.0717979" stop-color="white" stop-opacity="0" />
